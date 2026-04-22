@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" style="stop-color:#fffaf5"/>
+      <stop offset="100%" style="stop-color:#f5deb3"/>
+    </radialGradient>
+    <linearGradient id="croissant" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8c49a"/>
+      <stop offset="50%" style="stop-color:#d4a664"/>
+      <stop offset="100%" style="stop-color:#c9956c"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="10" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <path d="M50 280 Q120 120 200 150 Q280 120 350 280 Q280 340 200 310 Q120 340 50 280" fill="url(#croissant)" filter="url(#shadow)"/>
+  <path d="M70 265 Q130 135 200 160 Q270 135 330 265" stroke="#deb887" stroke-width="8" fill="none"/>
+  <path d="M90 270 Q140 155 200 175 Q260 155 310 270" stroke="#c9956c" stroke-width="6" fill="none"/>
+  <path d="M110 275 Q155 175 200 190 Q245 175 290 275" stroke="#c9956c" stroke-width="5" fill="none"/>
+  <path d="M130 280 Q170 195 200 205 Q230 195 270 280" stroke="#c9956c" stroke-width="4" fill="none"/>
+  <ellipse cx="140" cy="190" rx="15" ry="10" fill="#deb887" opacity="0.7"/>
+  <ellipse cx="200" cy="180" rx="18" ry="12" fill="#deb887" opacity="0.7"/>
+  <ellipse cx="260" cy="190" rx="15" ry="10" fill="#deb887" opacity="0.7"/>
+</svg>

@@ -1,0 +1,214 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart",
+    "switchToArabic": "Switch to Arabic",
+    "switchToEnglish": "Switch to English",
+    "toggleDark": "Switch to dark mode",
+    "toggleLight": "Switch to light mode",
+    "toggleMenu": "Toggle menu"
+  },
+  "home": {
+    "heroTitle1": "Handcrafted with",
+    "heroTitle2": "love",
+    "heroTitle3": ", baked with",
+    "heroTitle4": "passion",
+    "heroDesc": "From flaky croissants to decadent cakes, every treat at Sweet Haven is made fresh daily with the finest ingredients. Order for delivery or visit us in-store.",
+    "orderNow": "Order Now",
+    "ourStory": "Our Story",
+    "featuredTitle": "Featured Treats",
+    "featuredDesc": "Our most loved pastries, freshly baked every day",
+    "viewAll": "View All Products",
+    "whyTitle": "Why Sweet Haven?",
+    "whyMadeTitle": "Made with Love",
+    "whyMadeDesc": "Every pastry is handcrafted by our skilled bakers using time-honored recipes and techniques.",
+    "whyFreshTitle": "Fresh Daily",
+    "whyFreshDesc": "We bake fresh every morning so you always get the finest quality and taste.",
+    "whyDeliveryTitle": "Delivery & Pickup",
+    "whyDeliveryDesc": "Enjoy our pastries at home with delivery, or visit us for pickup and dine-in.",
+    "ctaTitle": "Ready to satisfy your sweet tooth?",
+    "ctaDesc": "Browse our full collection of artisan pastries and place your order today. Delivery and pickup available.",
+    "browseProducts": "Browse Products"
+  },
+  "products": {
+    "title": "Our Pastries",
+    "desc": "Explore our full collection of handcrafted treats",
+    "search": "Search pastries...",
+    "filterCategory": "Filter by category",
+    "sortBy": "Sort by",
+    "sortDefault": "Sort by",
+    "priceAsc": "Price: Low to High",
+    "priceDesc": "Price: High to Low",
+    "nameAz": "Name: A-Z",
+    "showing": "Showing",
+    "product": "product",
+    "products": "products",
+    "noResults": "No pastries found matching your search.",
+    "clearFilters": "Clear filters",
+    "addToCart": "Add to Cart"
+  },
+  "productDetails": {
+    "notFound": "Product Not Found",
+    "notFoundDesc": "The pastry you're looking for doesn't exist.",
+    "backToProducts": "Back to Products",
+    "orderType": "Order Type",
+    "delivery": "Delivery",
+    "pickup": "Pickup / Dine-in",
+    "addToCart": "Add to Cart",
+    "added": "✓ Added to Cart!",
+    "viewCart": "View Cart →",
+    "youMightAlsoLike": "You Might Also Like"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your Cart is Empty",
+    "emptyDesc": "Looks like you haven't added any pastries yet.",
+    "browseProducts": "Browse Products",
+    "orderSummary": "Order Summary",
+    "orderType": "Order Type",
+    "delivery": "Delivery",
+    "pickup": "Pickup / Dine-in",
+    "subtotal": "Subtotal",
+    "deliveryFee": "Delivery Fee",
+    "pickupFree": "Free",
+    "total": "Total",
+    "placeOrder": "Place Order",
+    "continueShopping": "Continue Shopping",
+    "clearCart": "Clear Cart",
+    "decreaseQty": "Decrease quantity",
+    "increaseQty": "Increase quantity",
+    "removeItem": "Remove from cart"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "A tradition of sweetness since 2010",
+    "storyTitle": "From a Small Kitchen to Your Table",
+    "storyP1": "Sweet Haven was born in 2010 from a simple dream: to bring the art of French pastry-making to our neighborhood. What started as a small home kitchen operation quickly grew into a beloved local bakery, thanks to our commitment to quality and craft.",
+    "storyP2": "Our founder, Marie Laurent, trained in Paris under some of the most renowned pastry chefs before bringing her expertise home. Every recipe in our collection carries the precision of classical French technique, blended with locally sourced ingredients and a touch of modern creativity.",
+    "storyP3": "Today, Sweet Haven serves hundreds of happy customers each week — whether they visit us in person or order from the comfort of their homes. But our mission remains the same: every pastry should feel like it was made just for you.",
+    "valuesTitle": "What We Stand For",
+    "qualityTitle": "Quality Ingredients",
+    "qualityDesc": "We source the finest butter, flour, chocolate, and seasonal fruits from trusted local and international suppliers.",
+    "handcraftedTitle": "Handcrafted Care",
+    "handcraftedDesc": "Every pastry is made by hand — from laminating our croissants to piping our macarons. No shortcuts, no compromises.",
+    "communityTitle": "Community First",
+    "communityDesc": "We love our community. From charity bake sales to local events, Sweet Haven is proud to give back to the neighborhood we call home.",
+    "teamTitle": "Meet Our Team",
+    "founder": "Founder & Head Pastry Chef",
+    "sousChef": "Sous Chef & Baker",
+    "decorator": "Cake Decorator",
+    "deliveryManager": "Delivery Manager"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We'd love to hear from you. Visit us, call us, or drop a message.",
+    "visitUs": "Visit Us",
+    "address": "Address",
+    "addressValue": "123 Pastry Lane\nSweetville, CA 90210",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Hours",
+    "hoursValue": "Mon–Fri: 7am – 7pm\nSat–Sun: 8am – 6pm",
+    "mapPlaceholder": "Map placeholder",
+    "sendMessage": "Send Us a Message",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "your@email.com",
+    "message": "Message",
+    "messagePlaceholder": "How can we help you?",
+    "send": "Send Message",
+    "success": "Thank you for your message! We'll get back to you soon."
+  },
+  "footer": {
+    "desc": "Artisan pastries crafted with love and the finest ingredients since 2010. Every bite tells a story of passion and tradition.",
+    "quickLinks": "Quick Links",
+    "visitUs": "Visit Us",
+    "address": "123 Pastry Lane",
+    "city": "Sweetville, CA 90210",
+    "phone": "(555) 123-4567",
+    "email": "hello@sweethaven.com",
+    "copyright": "Sweet Haven Pastry Shop. All rights reserved."
+  },
+  "orderType": {
+    "delivery": "Delivery",
+    "pickup": "Pickup / Dine-in"
+  },
+  "categories": {
+    "All": "All",
+    "Cakes": "Cakes",
+    "Pastries": "Pastries",
+    "Macarons": "Macarons",
+    "Cookies": "Cookies",
+    "Desserts": "Desserts"
+  },
+  "product": {
+    "1": {
+      "name": "Chocolate Éclair",
+      "description": "A delicate choux pastry filled with rich chocolate custard and topped with a glossy chocolate ganache. A classic French treat perfected by our master bakers."
+    },
+    "2": {
+      "name": "Strawberry Macarons",
+      "description": "Light and airy almond macaron shells with a luscious strawberry buttercream filling. Twelve pieces per box, each one a tiny masterpiece."
+    },
+    "3": {
+      "name": "Tiramisu",
+      "description": "Layers of espresso-soaked ladyfingers and velvety mascarpone cream, dusted with premium cocoa powder. An Italian classic made with love."
+    },
+    "4": {
+      "name": "Croissant",
+      "description": "Flaky, buttery layers that shatter at first bite. Our croissants are made with European-style butter and laminated by hand for the perfect texture."
+    },
+    "5": {
+      "name": "Red Velvet Cake",
+      "description": "A stunning three-layer red velvet cake with cream cheese frosting. Perfect for celebrations, this cake serves 10-12 people."
+    },
+    "6": {
+      "name": "Lemon Tart",
+      "description": "A crisp buttery tart shell filled with tangy lemon curd and topped with Italian meringue. Bright, zesty, and utterly delightful."
+    },
+    "7": {
+      "name": "Chocolate Chip Cookies",
+      "description": "Soft and chewy cookies loaded with premium dark chocolate chunks. A dozen cookies baked fresh every morning."
+    },
+    "8": {
+      "name": "Pistachio Macarons",
+      "description": "Elegant green-tinted macaron shells with a rich pistachio cream filling. Nutty, sweet, and absolutely irresistible. Twelve per box."
+    },
+    "9": {
+      "name": "Carrot Cake",
+      "description": "Moist carrot cake loaded with walnuts and spices, blanketed in tangy cream cheese frosting. A timeless favorite that serves 8-10."
+    },
+    "10": {
+      "name": "Almond Croissant",
+      "description": "Our classic croissant filled with frangipane almond cream, topped with sliced almonds and powdered sugar. Twice-baked for extra crunch."
+    },
+    "11": {
+      "name": "Oatmeal Raisin Cookies",
+      "description": "Hearty oatmeal cookies studded with plump raisins and a hint of cinnamon. A dozen wholesome treats baked with care."
+    },
+    "12": {
+      "name": "Crème Brûlée",
+      "description": "Silky vanilla bean custard beneath a perfectly caramelized sugar crust. Crack through the top to reveal the creamy indulgence beneath."
+    },
+    "13": {
+      "name": "Dark Chocolate Cake",
+      "description": "An indulgent three-layer dark chocolate cake with ganache frosting and chocolate shavings. For the true chocolate lover. Serves 10-12."
+    },
+    "14": {
+      "name": "Pain au Chocolat",
+      "description": "Buttery laminated dough wrapped around two bars of premium dark chocolate. Warm it up and watch the chocolate ooze."
+    },
+    "15": {
+      "name": "Vanilla Macarons",
+      "description": "Classic vanilla bean macarons with a smooth Madagascar vanilla buttercream. Simple, elegant, and timeless. Twelve per box."
+    },
+    "16": {
+      "name": "Snickerdoodle Cookies",
+      "description": "Soft and pillowy cookies rolled in cinnamon sugar. A dozen warm, comforting treats that pair perfectly with a cup of coffee."
+    }
+  }
+}
