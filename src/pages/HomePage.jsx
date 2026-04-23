@@ -11,8 +11,18 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-cream-100 via-pink-50 to-cream-200 dark:from-brown-800 dark:via-brown-900 dark:to-brown-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+      <section className="relative overflow-hidden bg-gradient-to-br from-cream-100/90 via-pink-50/90 to-cream-200/90 dark:from-brown-800/90 dark:via-brown-900/90 dark:to-brown-800/90">
+        <video 
+          className="absolute inset-0 z-0 w-full h-full object-cover opacity-20 dark:opacity-30"
+          autoPlay
+          loop
+          muted
+          playsInline
+        >
+          <source src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Croissant_making.webm" type="video/webm" />
+          <source src="/src/assets/images/hero-bg.mp4" type="video/mp4" />
+        </video>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-brown-800 dark:text-cream-100 leading-tight">
@@ -43,22 +53,22 @@ export default function HomePage() {
             <div className="relative">
               <div className="grid grid-cols-2 gap-4">
                 <img
-                  src="/src/assets/images/hero-croissant.svg"
+                  src="/src/assets/images/hero-croissant.jpg"
                   alt="Freshly baked croissants"
                   className="rounded-2xl shadow-lg w-full h-64 object-cover"
                 />
                 <img
-                  src="/src/assets/images/hero-macarons.svg"
+                  src="/src/assets/images/hero-macarons.jpg"
                   alt="Colorful macarons"
                   className="rounded-2xl shadow-lg w-full h-64 object-cover mt-8"
                 />
                 <img
-                  src="/src/assets/images/hero-tiramisu.svg"
+                  src="/src/assets/images/hero-tiramisu.jpg"
                   alt="Delicious tiramisu"
                   className="rounded-2xl shadow-lg w-full h-64 object-cover -mt-4"
                 />
                 <img
-                  src="/src/assets/images/hero-red-velvet.svg"
+                  src="/src/assets/images/hero-red-velvet.jpg"
                   alt="Red velvet cake"
                   className="rounded-2xl shadow-lg w-full h-64 object-cover mt-4"
                 />
